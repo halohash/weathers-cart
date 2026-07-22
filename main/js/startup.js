@@ -168,7 +168,7 @@ requestAnimationFrame(animate);
     seticonConfiguration(systemSettings.appearanceSettings.iconSet)
 
     if (systemSettings.appearanceSettings.adMessage[0] == "network") {
-      const data = await $.getJSON("https://mistwx.com/crawlnetwork.json")
+      const data = await $.getJSON("https://thedust.pages.dev/crawlnetwork.json")
       systemSettings.appearanceSettings.adMessage = data.crawls.scanv2
     }
 
@@ -290,7 +290,7 @@ function jsonFuncs() {
       map_key = systemSettings.apiKeys.map_key
       traf_key = systemSettings.apiKeys.traf_key
       if (systemSettings.appearanceSettings.adMessage[0] == "network") {
-        $.getJSON("https://mistwx.com/crawlnetwork.json", function(data) {
+        $.getJSON("https://thedust.pages.dev/crawlnetwork.json", function(data) {
           systemSettings.appearanceSettings.adMessage = data.crawls.scanv2
         })
       }
